@@ -1,43 +1,11 @@
 {
  "counts": {
-  "KHH": 5157,
+  "KHH": 5155,
   "RMQ": 668,
   "TNN": 382,
-  "TPE": 10664
+  "TPE": 10659
  },
  "fetch_log": [
-  {
-   "at": "2026-11-25 07:19:57",
-   "changed": 359,
-   "ok": true,
-   "rows": 10821,
-   "secs": 1.1,
-   "station": "TPE"
-  },
-  {
-   "at": "2026-11-25 07:19:57",
-   "changed": 128,
-   "ok": true,
-   "rows": 5241,
-   "secs": 0.8,
-   "station": "KHH"
-  },
-  {
-   "at": "2026-11-25 07:19:57",
-   "changed": 20,
-   "ok": true,
-   "rows": 677,
-   "secs": 0.5,
-   "station": "RMQ"
-  },
-  {
-   "at": "2026-11-25 07:19:57",
-   "changed": 11,
-   "ok": true,
-   "rows": 388,
-   "secs": 0.5,
-   "station": "TNN"
-  },
   {
    "at": "2026-11-25 17:22:38",
    "changed": 1094,
@@ -485,6 +453,38 @@
    "rows": 382,
    "secs": 0.5,
    "station": "TNN"
+  },
+  {
+   "at": "2026-11-30 05:30:31",
+   "changed": 418,
+   "ok": true,
+   "rows": 10659,
+   "secs": 0.8,
+   "station": "TPE"
+  },
+  {
+   "at": "2026-11-30 05:30:31",
+   "changed": 176,
+   "ok": true,
+   "rows": 5155,
+   "secs": 0.6,
+   "station": "KHH"
+  },
+  {
+   "at": "2026-11-30 05:30:31",
+   "changed": 33,
+   "ok": true,
+   "rows": 668,
+   "secs": 0.3,
+   "station": "RMQ"
+  },
+  {
+   "at": "2026-11-30 05:30:31",
+   "changed": 10,
+   "ok": true,
+   "rows": 382,
+   "secs": 0.4,
+   "station": "TNN"
   }
  ],
  "history_months": {
@@ -529,7 +529,7 @@
   "ISG|TPE": 192,
   "KCZ|TPE": 94,
   "KHH|CJU": 190,
-  "KHH|CTS": 175,
+  "KHH|CTS": 174,
   "KHH|DAD": 224,
   "KHH|FUK": 144,
   "KHH|GMP": 159,
@@ -548,7 +548,7 @@
   "KMI|TPE": 94,
   "KMJ|KHH": 96,
   "KMJ|TNN": 96,
-  "KMQ|KHH": 95,
+  "KMQ|KHH": 94,
   "KMQ|TPE": 95,
   "NGO|KHH": 143,
   "NGO|RMQ": 143,
@@ -562,7 +562,7 @@
   "OKA|TPE": 334,
   "OKJ|KHH": 142,
   "OKJ|TPE": 334,
-  "PUS|TPE": 334,
+  "PUS|TPE": 333,
   "RMQ|CJU": 96,
   "RMQ|NGO": 143,
   "RMQ|OKA": 95,
@@ -572,12 +572,12 @@
   "TNN|OKA": 95,
   "TPE|AXT": 94,
   "TPE|CJU": 334,
-  "TPE|CTS": 334,
+  "TPE|CTS": 333,
   "TPE|DAD": 143,
-  "TPE|FKS": 92,
+  "TPE|FKS": 93,
   "TPE|FUK": 334,
   "TPE|HKD": 265,
-  "TPE|HNA": 30,
+  "TPE|HNA": 27,
   "TPE|HND": 331,
   "TPE|HSG": 143,
   "TPE|ICN": 327,
@@ -587,7 +587,7 @@
   "TPE|KIX": 334,
   "TPE|KMI": 95,
   "TPE|KMQ": 92,
-  "TPE|NGO": 326,
+  "TPE|NGO": 325,
   "TPE|NRT": 332,
   "TPE|OIT": 96,
   "TPE|OKA": 334,
@@ -957,6 +957,6 @@
   "RMQ",
   "TNN"
  ],
- "total_rows": 16871,
- "updated": "2026-11-30 00:27:37"
+ "total_rows": 16864,
+ "updated": "2026-11-30 05:30:31"
 }
