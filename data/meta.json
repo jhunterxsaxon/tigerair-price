@@ -1,43 +1,11 @@
 {
  "counts": {
-  "KHH": 5043,
-  "RMQ": 645,
+  "KHH": 5072,
+  "RMQ": 644,
   "TNN": 368,
-  "TPE": 10275
+  "TPE": 10269
  },
  "fetch_log": [
-  {
-   "at": "2026-12-06 16:22:36",
-   "changed": 702,
-   "ok": true,
-   "rows": 10439,
-   "secs": 1.2,
-   "station": "TPE"
-  },
-  {
-   "at": "2026-12-06 16:22:36",
-   "changed": 348,
-   "ok": true,
-   "rows": 5063,
-   "secs": 0.9,
-   "station": "KHH"
-  },
-  {
-   "at": "2026-12-06 16:22:36",
-   "changed": 28,
-   "ok": true,
-   "rows": 657,
-   "secs": 0.5,
-   "station": "RMQ"
-  },
-  {
-   "at": "2026-12-06 16:22:36",
-   "changed": 17,
-   "ok": true,
-   "rows": 374,
-   "secs": 0.5,
-   "station": "TNN"
-  },
   {
    "at": "2026-12-07 00:31:51",
    "changed": 742,
@@ -485,6 +453,38 @@
    "rows": 368,
    "secs": 0.5,
    "station": "TNN"
+  },
+  {
+   "at": "2026-12-11 23:55:59",
+   "changed": 1043,
+   "ok": true,
+   "rows": 10269,
+   "secs": 0.9,
+   "station": "TPE"
+  },
+  {
+   "at": "2026-12-11 23:55:59",
+   "changed": 533,
+   "ok": true,
+   "rows": 5072,
+   "secs": 0.6,
+   "station": "KHH"
+  },
+  {
+   "at": "2026-12-11 23:55:59",
+   "changed": 54,
+   "ok": true,
+   "rows": 644,
+   "secs": 0.4,
+   "station": "RMQ"
+  },
+  {
+   "at": "2026-12-11 23:55:59",
+   "changed": 34,
+   "ok": true,
+   "rows": 368,
+   "secs": 0.3,
+   "station": "TNN"
   }
  ],
  "history_months": {
@@ -515,8 +515,8 @@
   "AXT|TPE": 92,
   "CJU|KHH": 139,
   "CJU|RMQ": 92,
-  "CJU|TPE": 319,
-  "CTS|KHH": 167,
+  "CJU|TPE": 317,
+  "CTS|KHH": 166,
   "CTS|TPE": 323,
   "DAD|KHH": 217,
   "DAD|TPE": 139,
@@ -525,25 +525,27 @@
   "FUK|TPE": 323,
   "GMP|KHH": 185,
   "HKD|TPE": 261,
-  "HNA|TPE": 31,
+  "HNA|TPE": 30,
+  "HND|KHH": 14,
   "HND|TPE": 322,
   "HSG|TPE": 137,
   "ICN|TPE": 315,
   "ISG|KHH": 92,
   "ISG|TPE": 185,
-  "KCZ|TPE": 90,
+  "KCZ|TPE": 89,
   "KHH|CJU": 184,
   "KHH|CTS": 167,
-  "KHH|DAD": 216,
+  "KHH|DAD": 215,
   "KHH|FUK": 138,
   "KHH|GMP": 182,
+  "KHH|HND": 14,
   "KHH|ISG": 92,
   "KHH|KIX": 323,
   "KHH|KMJ": 92,
   "KHH|KMQ": 90,
   "KHH|NGO": 139,
-  "KHH|NRT": 319,
-  "KHH|OKA": 322,
+  "KHH|NRT": 321,
+  "KHH|OKA": 323,
   "KHH|OKJ": 138,
   "KHH|SDJ": 135,
   "KIJ|TPE": 92,
@@ -556,47 +558,47 @@
   "KMQ|TPE": 91,
   "NGO|KHH": 139,
   "NGO|RMQ": 138,
-  "NGO|TPE": 319,
+  "NGO|TPE": 320,
   "NRT|KHH": 323,
-  "NRT|TPE": 321,
+  "NRT|TPE": 322,
   "OIT|TPE": 93,
   "OKA|KHH": 323,
   "OKA|RMQ": 92,
   "OKA|TNN": 92,
   "OKA|TPE": 323,
   "OKJ|KHH": 138,
-  "OKJ|TPE": 322,
+  "OKJ|TPE": 321,
   "PUS|TPE": 321,
   "RMQ|CJU": 93,
   "RMQ|NGO": 138,
-  "RMQ|OKA": 92,
+  "RMQ|OKA": 91,
   "SDJ|KHH": 138,
   "SDJ|TPE": 135,
   "TNN|KMJ": 92,
   "TNN|OKA": 92,
   "TPE|AXT": 91,
-  "TPE|CJU": 322,
-  "TPE|CTS": 322,
-  "TPE|DAD": 137,
-  "TPE|FKS": 88,
-  "TPE|FUK": 323,
-  "TPE|HKD": 252,
+  "TPE|CJU": 321,
+  "TPE|CTS": 321,
+  "TPE|DAD": 136,
+  "TPE|FKS": 89,
+  "TPE|FUK": 322,
+  "TPE|HKD": 251,
   "TPE|HNA": 29,
   "TPE|HND": 320,
   "TPE|HSG": 138,
   "TPE|ICN": 316,
   "TPE|ISG": 185,
-  "TPE|KCZ": 92,
+  "TPE|KCZ": 91,
   "TPE|KIJ": 91,
   "TPE|KIX": 323,
   "TPE|KMI": 92,
   "TPE|KMQ": 91,
   "TPE|NGO": 313,
-  "TPE|NRT": 318,
-  "TPE|OIT": 92,
-  "TPE|OKA": 322,
+  "TPE|NRT": 319,
+  "TPE|OIT": 93,
+  "TPE|OKA": 323,
   "TPE|OKJ": 323,
-  "TPE|PUS": 320,
+  "TPE|PUS": 319,
   "TPE|SDJ": 132,
   "TPE|YGJ": 92,
   "YGJ|TPE": 92
@@ -660,6 +662,10 @@
   ],
   [
    "HND",
+   "KHH"
+  ],
+  [
+   "HND",
    "TPE"
   ],
   [
@@ -701,6 +707,10 @@
   [
    "KHH",
    "GMP"
+  ],
+  [
+   "KHH",
+   "HND"
   ],
   [
    "KHH",
@@ -961,6 +971,6 @@
   "RMQ",
   "TNN"
  ],
- "total_rows": 16331,
- "updated": "2026-12-11 14:53:17"
+ "total_rows": 16353,
+ "updated": "2026-12-11 23:55:59"
 }
