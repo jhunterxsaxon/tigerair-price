@@ -1,43 +1,11 @@
 {
  "counts": {
-  "KHH": 5057,
+  "KHH": 5056,
   "RMQ": 644,
-  "TNN": 367,
-  "TPE": 10241
+  "TNN": 368,
+  "TPE": 10243
  },
  "fetch_log": [
-  {
-   "at": "2026-12-07 05:34:28",
-   "changed": 416,
-   "ok": true,
-   "rows": 10410,
-   "secs": 1.1,
-   "station": "TPE"
-  },
-  {
-   "at": "2026-12-07 05:34:28",
-   "changed": 189,
-   "ok": true,
-   "rows": 5049,
-   "secs": 0.8,
-   "station": "KHH"
-  },
-  {
-   "at": "2026-12-07 05:34:28",
-   "changed": 18,
-   "ok": true,
-   "rows": 654,
-   "secs": 0.3,
-   "station": "RMQ"
-  },
-  {
-   "at": "2026-12-07 05:34:28",
-   "changed": 13,
-   "ok": true,
-   "rows": 374,
-   "secs": 0.5,
-   "station": "TNN"
-  },
   {
    "at": "2026-12-07 17:13:15",
    "changed": 1017,
@@ -485,6 +453,38 @@
    "rows": 367,
    "secs": 0.3,
    "station": "TNN"
+  },
+  {
+   "at": "2026-12-12 14:51:52",
+   "changed": 680,
+   "ok": true,
+   "rows": 10243,
+   "secs": 0.9,
+   "station": "TPE"
+  },
+  {
+   "at": "2026-12-12 14:51:52",
+   "changed": 338,
+   "ok": true,
+   "rows": 5056,
+   "secs": 0.3,
+   "station": "KHH"
+  },
+  {
+   "at": "2026-12-12 14:51:52",
+   "changed": 51,
+   "ok": true,
+   "rows": 644,
+   "secs": 0.3,
+   "station": "RMQ"
+  },
+  {
+   "at": "2026-12-12 14:51:52",
+   "changed": 24,
+   "ok": true,
+   "rows": 368,
+   "secs": 0.4,
+   "station": "TNN"
   }
  ],
  "history_months": {
@@ -512,7 +512,7 @@
  "history_since": "2026-10-29 14:05:00",
  "imported_from": "1151022s/data/prices.db",
  "route_counts": {
-  "AXT|TPE": 91,
+  "AXT|TPE": 92,
   "CJU|KHH": 138,
   "CJU|RMQ": 92,
   "CJU|TPE": 320,
@@ -529,25 +529,25 @@
   "HND|KHH": 14,
   "HND|TPE": 320,
   "HSG|TPE": 137,
-  "ICN|TPE": 310,
+  "ICN|TPE": 314,
   "ISG|KHH": 92,
   "ISG|TPE": 184,
-  "KCZ|TPE": 88,
+  "KCZ|TPE": 87,
   "KHH|CJU": 184,
   "KHH|CTS": 167,
-  "KHH|DAD": 216,
+  "KHH|DAD": 213,
   "KHH|FUK": 138,
-  "KHH|GMP": 182,
+  "KHH|GMP": 183,
   "KHH|HND": 14,
   "KHH|ISG": 92,
   "KHH|KIX": 322,
   "KHH|KMJ": 92,
-  "KHH|KMQ": 89,
+  "KHH|KMQ": 90,
   "KHH|NGO": 138,
-  "KHH|NRT": 320,
+  "KHH|NRT": 319,
   "KHH|OKA": 321,
   "KHH|OKJ": 138,
-  "KHH|SDJ": 134,
+  "KHH|SDJ": 135,
   "KIJ|TPE": 92,
   "KIX|KHH": 322,
   "KIX|TPE": 321,
@@ -555,12 +555,12 @@
   "KMJ|KHH": 92,
   "KMJ|TNN": 92,
   "KMQ|KHH": 92,
-  "KMQ|TPE": 91,
+  "KMQ|TPE": 90,
   "NGO|KHH": 138,
   "NGO|RMQ": 138,
   "NGO|TPE": 319,
   "NRT|KHH": 321,
-  "NRT|TPE": 321,
+  "NRT|TPE": 320,
   "OIT|TPE": 92,
   "OKA|KHH": 322,
   "OKA|RMQ": 92,
@@ -575,31 +575,31 @@
   "SDJ|KHH": 137,
   "SDJ|TPE": 135,
   "TNN|KMJ": 92,
-  "TNN|OKA": 91,
+  "TNN|OKA": 92,
   "TPE|AXT": 91,
   "TPE|CJU": 321,
   "TPE|CTS": 321,
-  "TPE|DAD": 137,
+  "TPE|DAD": 136,
   "TPE|FKS": 89,
   "TPE|FUK": 322,
-  "TPE|HKD": 250,
-  "TPE|HNA": 28,
+  "TPE|HKD": 251,
+  "TPE|HNA": 27,
   "TPE|HND": 320,
   "TPE|HSG": 138,
-  "TPE|ICN": 314,
+  "TPE|ICN": 315,
   "TPE|ISG": 184,
-  "TPE|KCZ": 91,
+  "TPE|KCZ": 90,
   "TPE|KIJ": 91,
   "TPE|KIX": 322,
   "TPE|KMI": 92,
   "TPE|KMQ": 91,
-  "TPE|NGO": 311,
+  "TPE|NGO": 313,
   "TPE|NRT": 318,
   "TPE|OIT": 92,
   "TPE|OKA": 322,
   "TPE|OKJ": 322,
   "TPE|PUS": 319,
-  "TPE|SDJ": 132,
+  "TPE|SDJ": 131,
   "TPE|YGJ": 92,
   "YGJ|TPE": 92
  },
@@ -971,6 +971,6 @@
   "RMQ",
   "TNN"
  ],
- "total_rows": 16309,
- "updated": "2026-12-12 08:44:32"
+ "total_rows": 16311,
+ "updated": "2026-12-12 14:51:52"
 }
